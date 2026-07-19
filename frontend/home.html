@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Road Accident Severity Prediction</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<script>
+function logout() {
+    localStorage.clear();
+    window.location.href = "/";
+}
+</script>
+<body class="home-page">
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🚗 Road Accident Severity Prediction
+        </div>
+
+        <div class="menu">
+
+            <a href="/home">Home</a>
+
+            <a href="/prediction">Prediction</a>
+
+            <a href="/history">History</a>
+
+            <a href="#" onclick="logout()">Logout</a>
+
+        </div>
+
+    </nav>
+
+    <section class="hero">
+
+        <h1>Road Accident Severity Prediction</h1>
+
+        <p>
+            Predict accident severity using Machine Learning,
+            FastAPI and PostgreSQL.
+        </p>
+
+        <button onclick="window.location.href='/prediction'">
+        Start Prediction
+        </button>
+
+    </section>
+
+    <section class="features">
+
+        <div class="feature-card">
+
+            <h2>🤖 Random Forest</h2>
+
+            <p>
+                Predicts accident severity accurately using
+                trained machine learning model.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <h2>⚡ FastAPI</h2>
+
+            <p>
+                High-performance backend API for fast predictions.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <h2>🗄 PostgreSQL</h2>
+
+            <p>
+                Stores users and prediction history securely.
+            </p>
+
+        </div>
+
+    </section>
+
+    <script>
+
+        document.getElementById("logout").onclick = function(){
+
+            window.location.href="login.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prediction</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+<script>
+function logout() {
+    localStorage.clear();
+    window.location.href = "/";
+}
+</script>
+<body class="prediction-page">
+
+<nav class="navbar">
+
+    <div class="logo">
+        🚗 Road Accident Severity Prediction
+    </div>
+
+    <div class="menu">
+
+        <a href="/home">Home</a>
+
+        <a href="/history">History</a>
+
+        <a href="#" onclick="logout()">Logout</a>
+
+    </div>
+
+</nav>
+
+<div class="prediction-container">
+
+<h1>Accident Severity Prediction</h1>
+
+<form id="predictionForm">
+
+<!-- Accident Information -->
+
+<h2>Accident Information</h2>
+
+<div class="form-grid">
+
+<div>
+
+<label>Police Force</label>
+
+<select id="Police_Force">
+
+    <option value="1">Police Force 1</option>
+    <option value="2">Police Force 2</option>
+    <option value="3">Police Force 3</option>
+    <option value="4">Police Force 4</option>
+    <option value="5">Police Force 5</option>
+    <option value="6">Police Force 6</option>
+    <option value="7">Police Force 7</option>
+    <option value="8">Police Force 8</option>
+    <option value="9">Police Force 9</option>
+    <option value="10">Police Force 10</option>
+    <option value="11">Police Force 11</option>
+    <option value="12">Police Force 12</option>
+    <option value="13">Police Force 13</option>
+    <option value="14">Police Force 14</option>
+    <option value="15">Police Force 15</option>
+    <option value="16">Police Force 16</option>
+    <option value="17">Police Force 17</option>
+    <option value="18">Police Force 18</option>
+    <option value="19">Police Force 19</option>
+    <option value="20">Police Force 20</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>Number of Vehicles</label>
+
+<input
+type="number"
+id="Number_of_Vehicles"
+min="1"
+max="10"
+value="2"
+required>
+
+</div>
+
+<div>
+<label>Number of Casualties</label>
+
+<input
+type="number"
+id="Number_of_Casualties"
+min="1"
+max="20"
+value="1"
+required>
+<br>
+</div>
+
+<div>
+
+<label>Day of Week</label>
+
+<select id="Day_of_Week">
+
+    <option value="1">Sunday</option>
+
+    <option value="2">Monday</option>
+
+    <option value="3">Tuesday</option>
+
+    <option value="4">Wednesday</option>
+
+    <option value="5">Thursday</option>
+
+    <option value="6">Friday</option>
+
+    <option value="7">Saturday</option>
+
+</select>
+
+</div>
+
+</div>
+
+<!-- Road Information -->
+
+<h2>Road Information</h2>
+<br>
+<div class="form-grid">
+
+<div>
+<label>Local_Authority_District</label>
+<input
+type="number"
+id="Local_Authority_District"
+min="1"
+max="500"
+value="1"
+required>
+</div>
+
+<div>
+
+<label>First Road Class</label>
+
+<select id="First_Road_Class">
+
+<option value="1">Class 1</option>
+<option value="2">Class 2</option>
+<option value="3">Class 3</option>
+<option value="4">Class 4</option>
+<option value="5">Class 5</option>
+<option value="6">Class 6</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>Second Road Class</label>
+
+<select id="Second_Road_Class">
+
+<option value="1">Class 1</option>
+<option value="2">Class 2</option>
+<option value="3">Class 3</option>
+<option value="4">Class 4</option>
+<option value="5">Class 5</option>
+<option value="6">Class 6</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>Speed Limit</label>
+
+<select id="Speed_limit">
+
+    <option value="20">20 km/h</option>
+
+    <option value="30">30 km/h</option>
+
+    <option value="40">40 km/h</option>
+
+    <option value="50">50 km/h</option>
+
+    <option value="60">60 km/h</option>
+
+    <option value="70">70 km/h</option>
+
+</select>
+
+
+</div>
+
+</div>
+
+<h2>Location Information</h2>
+
+<div class="form-grid">
+
+    <div>
+
+        <label>Urban / Rural Area</label>
+
+        <select id="Urban_or_Rural_Area">
+
+            <option value="1">Urban</option>
+
+            <option value="2">Rural</option>
+
+        </select>
+
+    </div>
+
+    <div>
+
+        <label>Year</label>
+
+        <select id="Year">
+
+            <option value="2005">2005</option>
+
+            <option value="2006">2006</option>
+
+            <option value="2007">2007</option>
+
+        </select>
+
+    </div>
+
+</div>
+
+<!-- Dropdowns -->
+
+<div class="form-grid" id="dropdownContainer"></div>
+
+<br>
+
+<button type="submit">
+
+Predict Severity
+
+</button>
+
+</form>
+
+</div>
+
+<script src="/js/prediction.js"></script>
+
+</body>
+
+</html>
